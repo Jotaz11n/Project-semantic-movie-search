@@ -29,13 +29,13 @@ Google Colab / Jupyter Notebook
 📂 Estrutura do Repositório
 
 ├── Notebook_Python_para_o_Colab.ipynb   # Código-fonte completo com instalação, indexação, busca e testes
+
 ├── busca_vetorial_filmes.pdf            # Apresentação executiva do projeto (3 slides)
+
 └── README.md                            # Documentação do repositório
 
 
 🚀 Como Executar
-
-No Google Colab (Recomendado)
 
 Abra o arquivo .ipynb diretamente no Google Colab.
 
