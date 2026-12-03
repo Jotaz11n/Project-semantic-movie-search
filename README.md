@@ -1,6 +1,6 @@
 🎬 Semantic Movie Search (busca-semantica-filmes)
 
-Sistema de busca semântica de filmes a partir de descrições em linguagem natural, desenvolvido como projeto prático de IA Aplicada (Semana 10 — Bancos Vetoriais).
+Sistema de busca semântica de filmes a partir de descrições em linguagem natural, desenvolvido como projeto prático de IA
 
 O objetivo é permitir que um usuário encontre o filme desejado descrevendo o enredo ou o tema com suas próprias palavras, sem precisar saber o título exato nem usar as mesmas palavras-chave cadastradas na sinopse.
 
